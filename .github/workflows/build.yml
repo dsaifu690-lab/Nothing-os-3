@@ -94,3 +94,4 @@ jobs:
           name: ProSuite-debug-APK
           path: ${{ runner.temp }}/prosuite-output/ProSuite-debug.apk
           if-no-files-found: error
+          
